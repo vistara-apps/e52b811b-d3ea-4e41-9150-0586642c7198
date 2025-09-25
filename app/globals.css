@@ -62,6 +62,35 @@
     --chart-5: 27 87% 67%;
   }
 
+  .culinary {
+    /* Culinary theme - warm, appetizing colors */
+    --background: 0 0% 98%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 350 70% 50%; /* Warm red for culinary theme */
+    --primary-foreground: 0 0% 98%;
+    --secondary: 180 70% 50%; /* Teal accent */
+    --secondary-foreground: 222.2 84% 4.9%;
+    --accent: 180 70% 50%; /* Teal accent */
+    --accent-foreground: 222.2 84% 4.9%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 350 70% 50%;
+    --radius: 0.5rem;
+    --chart-1: 350 70% 50%;
+    --chart-2: 180 70% 50%;
+    --chart-3: 45 93% 58%;
+    --chart-4: 197 37% 24%;
+    --chart-5: 27 87% 67%;
+  }
+
   .dark {
     --background: 222.2 84% 4.9%;
     --foreground: 210 40% 98%;

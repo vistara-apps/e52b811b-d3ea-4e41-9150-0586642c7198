@@ -1,10 +1,18 @@
 import type { Metadata } from 'next'
 import './globals.css'
 import { ThemeProvider } from './components/ThemeProvider'
+import { Providers } from '@/components/providers'
 
 export const metadata: Metadata = {
-  title: 'Base Mini App',
-  description: 'Built with Zara',
+  title: 'Culinary Clicks - Live Culinary Studio',
+  description: 'Clip, Cook, Connect: Your Live Culinary Studio. Join live cooking sessions, clip recipes, and engage with culinary creators.',
+  keywords: 'cooking, live streaming, recipes, culinary, NFT, crypto, Base network',
+  authors: [{ name: 'Culinary Clicks Team' }],
+  openGraph: {
+    title: 'Culinary Clicks - Live Culinary Studio',
+    description: 'Clip, Cook, Connect: Your Live Culinary Studio',
+    type: 'website',
+  },
 }
 
 export default function RootLayout({
@@ -15,9 +23,11 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        <ThemeProvider defaultTheme="default">
-          {children}
-        </ThemeProvider>
+        <Providers>
+          <ThemeProvider defaultTheme="culinary">
+            {children}
+          </ThemeProvider>
+        </Providers>
       </body>
     </html>
   )
